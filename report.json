@@ -1,0 +1,33 @@
+{
+  "summary": {
+    "test_suite": "GitHub Automation",
+    "tests_executed": 1,
+    "tests_passed": 0,
+    "tests_failed": 1,
+    "tests_skipped": 0,
+    "execution_status": "FAILED",
+    "test_start_time": "2026-07-24T09:41:05.330Z",
+    "test_end_time": "2026-07-24T09:41:35.518Z"
+  },
+  "testcases": [
+    {
+      "test_id": "1.1",
+      "test_type": "[MUST]",
+      "test_title": "Reuse session and download repository",
+      "test_category": "GitHub",
+      "start_time": 1784886065330,
+      "end_time": 1784886095518,
+      "test_result": "FAILED",
+      "attempt_count": 1,
+      "max_attempt_count": 1,
+      "output": [
+        "Error: page.click: Test ended.\nCall log:\n\u001b[2m  - waiting for locator('text=Download ZIP')\u001b[22m\n"
+      ],
+      "metrics": [],
+      "console_logfile": [
+        "execution.log"
+      ],
+      "logcat_file": []
+    }
+  ]
+}

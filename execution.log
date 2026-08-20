@@ -1,0 +1,71 @@
+STEP: Reusing GitHub session from auth.json at 2026-07-16T07:16:06.130Z
+Repository downloaded successfully at 2026-07-16T07:16:19.849Z
+STEP: Reusing GitHub session from auth.json at 2026-07-17T05:42:22.953Z
+Repository downloaded successfully at 2026-07-17T05:42:38.861Z
+STEP: Reusing GitHub session from auth.json at 2026-07-22T06:46:40.923Z
+Test Failed at 2026-07-22T06:47:10.456Z
+Error: page.click: Test ended.
+Call log:
+[2m  - waiting for locator('text=Download ZIP')[22m
+
+STEP: Reusing GitHub session from auth.json at 2026-07-22T06:47:16.979Z
+Repository downloaded successfully at 2026-07-22T06:47:31.349Z
+STEP: Reusing GitHub session from auth.json at 2026-07-22T06:48:24.459Z
+Repository downloaded successfully at 2026-07-22T06:48:38.817Z
+STEP: Reusing GitHub session from auth.json at 2026-07-22T06:53:20.549Z
+Repository downloaded successfully at 2026-07-22T06:53:36.675Z
+STEP: Reusing GitHub session from auth.json at 2026-07-22T07:08:12.904Z
+Repository downloaded successfully at 2026-07-22T07:08:29.369Z
+STEP: Reusing GitHub session from auth.json at 2026-07-22T07:12:14.758Z
+Repository downloaded successfully at 2026-07-22T07:12:29.889Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:04:51.991Z
+Repository downloaded successfully at 2026-07-24T09:05:06.386Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:10:42.644Z
+Repository downloaded successfully at 2026-07-24T09:10:58.811Z
+Repository downloaded successfully at 2026-07-24T09:10:59.187Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:11:55.294Z
+Repository downloaded successfully at 2026-07-24T09:12:09.791Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:14:32.388Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:14:36.433Z
+Repository downloaded successfully at 2026-07-24T09:14:49.694Z
+Repository downloaded successfully at 2026-07-24T09:14:53.495Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:15:22.057Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:15:23.497Z
+Repository downloaded successfully at 2026-07-24T09:15:37.191Z
+Repository downloaded successfully at 2026-07-24T09:15:39.186Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:24:58.143Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:25:00.901Z
+Repository downloaded successfully at 2026-07-24T09:25:17.375Z
+Repository downloaded successfully at 2026-07-24T09:25:18.528Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:33:01.843Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:33:16.457Z
+Repository downloaded successfully at 2026-07-24T09:33:31.057Z
+Test Failed at 2026-07-24T09:33:31.649Z
+Error: page.click: Test ended.
+Call log:
+[2m  - waiting for locator('text=Download ZIP')[22m
+
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:33:36.167Z
+Repository downloaded successfully at 2026-07-24T09:33:49.547Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:36:34.786Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:36:37.224Z
+Repository downloaded successfully at 2026-07-24T09:36:50.828Z
+Repository downloaded successfully at 2026-07-24T09:36:53.577Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:37:12.572Z
+Test Failed at 2026-07-24T09:37:12.698Z
+Error: page.goto: net::ERR_ABORTED at https://github.com/
+Call log:
+[2m  - navigating to "https://github.com/", waiting until "load"[22m
+
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:37:24.576Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:37:26.499Z
+Repository downloaded successfully at 2026-07-24T09:37:39.795Z
+Repository downloaded successfully at 2026-07-24T09:37:41.170Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:41:05.494Z
+STEP: Reusing GitHub session from auth.json at 2026-07-24T09:41:07.205Z
+Repository downloaded successfully at 2026-07-24T09:41:23.635Z
+Test Failed at 2026-07-24T09:41:35.518Z
+Error: page.click: Test ended.
+Call log:
+[2m  - waiting for locator('text=Download ZIP')[22m
+
